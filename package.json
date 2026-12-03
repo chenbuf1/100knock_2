@@ -4,21 +4,23 @@
   "description": "実行結果： ``` git version 2.39.5 (Apple Git-154) ```",
   "main": "main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chenbuf1/100knock.git"
+    "url": "git+https://github.com/chenbuf1/100knock_2.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/chenbuf1/100knock/issues"
+    "url": "https://github.com/chenbuf1/100knock_2/issues"
   },
-  "homepage": "https://github.com/chenbuf1/100knock#readme",
+  "homepage": "https://github.com/chenbuf1/100knock_2#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.7"
   }
 }
